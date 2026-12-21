@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Trainer outputs / model artifacts
+outputs/
+runs/
+checkpoints/
+trainer/data/
+*.ckpt
+*.pt
+*.pth
+*.ply
+*.spz
+*.splat
+
+# Logs, env, secrets
+*.log
+.env
+.env.*
+
+# Tooling / local state
+.serena/
+.claude/settings.local.json
+.claude/budget.json
+
+# Recordings
+*.mp4
+*.mov
